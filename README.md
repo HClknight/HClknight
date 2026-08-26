@@ -28,8 +28,7 @@ I make things I find interesting — from software and games to photography and 
 
 ## 🌐 Find Me
 
-* Bilibili: [你的名字](你的链接)
-* Website: [你的个人网站](你的链接)
+* Bilibili: https://space.bilibili.com/151242495
 
 ---
 
